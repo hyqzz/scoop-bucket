@@ -1,0 +1,18 @@
+{
+  "version": "2.1.0",
+  "description": "Windows terminal system monitor for CPU/GPU clocks, temperatures, VRAM and throttling.",
+  "homepage": "https://github.com/hyqzz/slowtop",
+  "license": "MIT",
+  "url": "https://github.com/hyqzz/slowtop/releases/download/v2.1.0/slowtop-v2.1.0.zip",
+  "hash": "f6bb8b9fc9620ec651ae0c5f565fa39cadf5decd7e8dd2232018c8b5ff1db114",
+  "bin": [["slowtop.cmd", "slowtop"]],
+  "checkver": {
+    "github": "https://github.com/hyqzz/slowtop"
+  },
+  "autoupdate": {
+    "url": "https://github.com/hyqzz/slowtop/releases/download/v$version/slowtop-v$version.zip",
+    "hash": {
+      "url": "$url.sha256"
+    }
+  }
+}
