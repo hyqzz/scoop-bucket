@@ -1,22 +1,22 @@
-# slowtop Scoop bucket
+# isSlow Scoop bucket
 
-Install [slowtop](https://github.com/hyqzz/slowtop), a zero-dependency Windows terminal system monitor for CPU/GPU clocks, temperatures and throttling.
+Install [isSlow](https://github.com/hyqzz/isSlow), a zero-dependency Windows terminal system monitor for CPU/GPU clocks, temperatures and throttling.
 
 ```powershell
 scoop bucket add hyqzz https://github.com/hyqzz/scoop-bucket
-scoop install slowtop
+scoop install isslow
 ```
 
 Then run:
 
 ```powershell
-slowtop
+isslow
 ```
 
 Update:
 
 ```powershell
-scoop update slowtop
+scoop update isslow
 ```
 
-The manifest points at the GitHub Release zip and its SHA256. See the main README and FAQ for limitations.
+**isSlow** is the product name; the command is **`isslow`**. The manifest points at the lowercase GitHub Release asset and its SHA256.
