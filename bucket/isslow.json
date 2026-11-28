@@ -1,10 +1,10 @@
 {
-  "version": "3.1.1",
+  "version": "3.2.0",
   "description": "isSlow - a Windows terminal system monitor for CPU/GPU clocks, temperatures, VRAM and throttling.",
   "homepage": "https://github.com/hyqzz/isSlow",
   "license": "MIT",
-  "url": "https://github.com/hyqzz/isSlow/releases/download/v3.1.1/isslow-v3.1.1.zip",
-  "hash": "64e847e2a381e5d7ac12a004fa9c5ef3631a89d23ba8da105a9a4a6a95d13a7a",
+  "url": "https://github.com/hyqzz/isSlow/releases/download/v3.2.0/isslow-v3.2.0.zip",
+  "hash": "2ff0496d78433792ab8cdb4d29f20caff554ed609c0eb4f68335f50568875854",
   "bin": [["isslow.cmd", "isslow"]],
   "checkver": {
     "github": "https://github.com/hyqzz/isSlow"
